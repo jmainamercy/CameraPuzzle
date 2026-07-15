@@ -90,7 +90,7 @@ export default function Home() {
 
         {gameState === "WIN" && (
           <div className="win-screen">
-            <h2 className="win-title">🎉 Puzzle Solved!</h2>
+            <h2 className="win-title"> Puzzle Solved!</h2>
             <p className="win-stats">
               Final Time: <span className="win-time">{formatTime(time)}</span>
             </p>
